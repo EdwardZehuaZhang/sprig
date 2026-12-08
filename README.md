@@ -35,7 +35,7 @@ Sprig has no Dock icon. Click his face in the menu bar to hide him for a while, 
 ---
 
 <p align="center">
-  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, Creative Technologist" width="100%"></a>
 </p>
 
 <p align="center">
@@ -45,6 +45,6 @@ Sprig has no Dock icon. Click his face in the menu bar to hide him for a while, 
 </p>
 
 <p align="center">
-  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a>.</sub>
 </p>
 <!-- ez-footer:end -->
