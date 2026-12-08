@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="Sprig, by Edward Zhang" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 # Sprig
 
 Sprig is a little mint dragon who lives on your Mac desktop. He wanders around, runs off the edge of the screen, and sometimes drags in a small card, like a reminder to take a break. You can pick him up and throw him.
@@ -24,3 +30,21 @@ xattr -dr com.apple.quarantine /Applications/Sprig.app
 ## Using Sprig
 
 Sprig has no Dock icon. Click his face in the menu bar to hide him for a while, turn his sounds off, or choose **Put Sprig to bed** to quit. The camera only turns on after you click **Open camera** on his card.
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/EdwardZehuaZhang">GitHub</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.kelin.studio">Kelin Studio</a>
+</p>
+
+<p align="center">
+  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+</p>
+<!-- ez-footer:end -->
